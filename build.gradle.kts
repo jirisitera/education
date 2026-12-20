@@ -10,7 +10,7 @@ repositories {
     maven {url = uri("https://repo.papermc.io/repository/maven-public/")}
 }
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
+    compileOnly("io.papermc.paper:paper-api:26.1.1.build.+")
 }
 java {
     toolchain.languageVersion.set(JavaLanguageVersion.of(25))
@@ -25,7 +25,7 @@ tasks {
         }
     }
     runServer {
-        minecraftVersion("1.21.11")
+        minecraftVersion("26.1.1")
         downloadPlugins {
         }
     }
